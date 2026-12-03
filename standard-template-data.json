@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.1.0",
-    "generatedAt": "2026-12-03T02:37:17.224156333Z",
+    "version": "1.2.0",
+    "generatedAt": "2026-12-03T02:41:59.848764241Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1985,7 +1985,83 @@
                 ],
                 "description": ""
               },
-              "about": [ ]
+              "about": [
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a239c7-aedf-7d28-8231-4b5e86d282e0",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/main_about/1796265717085-2tjnev4dwt.jpg",
+                      "sortOrder": 0,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "d16b2e5d-7130-41cc-9339-86afcda2de41"
+                    }
+                  ],
+                  "blockId": "d16b2e5d-7130-41cc-9339-86afcda2de41",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a239c7-aeb5-76bc-87d6-76ba978ae33c",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/main_about/1796265717085-3b4wnk50sy.jpg",
+                      "sortOrder": 1,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "0110cc94-e20d-412d-8de0-a8d4802b998c"
+                    }
+                  ],
+                  "blockId": "0110cc94-e20d-412d-8de0-a8d4802b998c",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a239c7-ae7e-7991-aca1-02c1396fe64a",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/main_about/1796265717099-9k9g07aj0u.jpg",
+                      "sortOrder": 2,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "673bbb85-23cf-420e-9264-a8ee8d36885f"
+                    }
+                  ],
+                  "blockId": "673bbb85-23cf-420e-9264-a8ee8d36885f",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a239c7-ae90-7e85-81ae-e83ff3bfa471",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/main_about/1796265717092-sb679432xi.jpg",
+                      "sortOrder": 4,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "842fe4c7-3cfb-4867-869e-ec59a54805c8"
+                    }
+                  ],
+                  "blockId": "842fe4c7-3cfb-4867-869e-ec59a54805c8",
+                  "description": ""
+                },
+                {
+                  "title": "",
+                  "images": [
+                    {
+                      "id": "01a239c7-af31-7c8a-a84a-625b2d30e440",
+                      "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/main_about/1796265717092-1zt7rdld7s.jpg",
+                      "sortOrder": 3,
+                      "description": "",
+                      "isSelected": true,
+                      "blockId": "7f1de2b9-7ad0-4bd5-82d2-3f8431082f65"
+                    }
+                  ],
+                  "blockId": "7f1de2b9-7ad0-4bd5-82d2-3f8431082f65",
+                  "description": ""
+                }
+              ]
             }
           ]
         },
