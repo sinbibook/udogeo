@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.7.0",
-    "generatedAt": "2026-12-03T02:59:39.658120169Z",
+    "version": "1.8.0",
+    "generatedAt": "2026-12-03T03:00:03.523541612Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1849,7 +1849,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "A Slow Afternoon by the Sea"
               },
               "closing": {
                 "title": "",
