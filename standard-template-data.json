@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.8.0",
-    "generatedAt": "2026-12-03T03:00:03.523541612Z",
+    "version": "1.9.0",
+    "generatedAt": "2026-12-03T03:01:16.858441314Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1874,7 +1874,7 @@
                     "id": "01a239cf-7110-7c10-9df0-f919e7253f67",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225620-ghkafak3su.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": "사계절 풍경을 바라보며 힐링",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1882,7 +1882,7 @@
                     "id": "01a239cf-71b7-78c8-bb22-6b50af9d35e9",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225622-m2tiwzf3t7.jpg",
                     "sortOrder": 1,
-                    "description": "",
+                    "description": "함께하는 여행의 추억",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1890,7 +1890,7 @@
                     "id": "01a239cf-70fb-73fd-876d-861b2c4075bf",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225616-nihaozl51k.jpg",
                     "sortOrder": 2,
-                    "description": "",
+                    "description": "여유로운 공간에서 즐기는 한끼",
                     "isSelected": true,
                     "blockId": null
                   },
@@ -1898,7 +1898,7 @@
                     "id": "01a239cf-70ef-751f-b660-368068a6dc19",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225617-f3dvgphmga.jpg",
                     "sortOrder": 3,
-                    "description": "",
+                    "description": "은은하게 퍼지는 불빛 속 휴식",
                     "isSelected": true,
                     "blockId": null
                   },
