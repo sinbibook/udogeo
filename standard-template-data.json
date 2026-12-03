@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.6.0",
-    "generatedAt": "2026-12-03T02:56:16.966972634Z",
+    "version": "1.7.0",
+    "generatedAt": "2026-12-03T02:59:39.658120169Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -22,12 +22,12 @@
     "checkin": "15:00",
     "checkout": "11:00",
     "checkInOutInfo": "[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 체크인 마감 시간 제한은 없으나, 늦은시간에 할 경우 펜션에 사전 문의 부탁드립니다.",
-    "usageGuide": "[공지사항]\n- 숙소 정책에 따라 만 19세 미만 미성년자의 단독 투숙은 제한될 수 있습니다.\n- 만 19세 미만 여행자의 경우 숙소 정책에 따라 법정대리인의 동반 또는 법정대리인 동의서 제출을 요구받을 수 있습니다.\n- 체크인 시 숙소의 연령 제한 정책에 따라 투숙이 거절되는 경우, 이는 여행자 귀책 사유에 해당하며 당사는 이에 대하여 환불 등의 책임을 부담하지 않습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 체크인 마감 시간 제한은 없으나, 늦은시간에 할 경우 펜션에 사전 문의 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 17세 이상\n- 아동: 24개월 이상~17세 미만\n- 유아: 24개월 미만\n\n[추가요금]\n- 결제방법: 후결제(현장결제)\n※ 유아는 인원 수에 포함시키지 않습니다..\n※ 초과 입실 가능 인원: 최대 2인 (총 입실 인원 10명 이내) \n※ 침구추가는 추가된 인원수에 따라 제공됩니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 객실 테라스\n- 바베큐 형태: 숯불\n- 제공 구성: 숯불+그릴망\n- 이용 요금: 4인: 15,000(1박기준/현장결제)\n- 신청 : 사전예약\n- 준비 소요시간: 10분 \n- 우천 시: 이용 불가\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 이용 시간은 제한 없습니다.\n\n[애견동반]\n- 이용 객실: 전 객실\n- 이용 요금: 무료\n- 제한 무게: 없음\n- 제한 마릿수: 없음\n- 반려동물 허용 종류: 반려견, 반려묘 \n- 제한 사항: 없음\n- 애견 비품: 없음\n\n[불멍]\n- 이용 객실: 전 객실\n- 운영 기간: 제한 없음\n- 이용 장소: 객실 테라스 앞 마당\n- 제공 구성: 개인 준비\n- 개인 불멍 용품(화롯대, 연료 등) 지참: 가능\n- 외부 장작 반입: 가능\n- 이용 요금: 무료\n- 신청 : 사전 예약\n- 우천 시: 이용 불가\n※ 이용 시간은  제한 없습니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n\n[주변여행지]\n\n- 우도정원 차량 약 3분\n- 산호해수욕장 차량 약 4분\n- 천진항 차량 약 5분\n- 하고동해수욕장 차량 약 6분\n- 훈데르트바서파크 차량 약 6분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 한 객실에 2대 주차 가능\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가",
+    "usageGuide": "- 숙소 정책에 따라 만 19세 미만 미성년자의 단독 투숙은 제한될 수 있습니다.\n- 만 19세 미만 여행자의 경우 숙소 정책에 따라 법정대리인의 동반 또는 법정대리인 동의서 제출을 요구받을 수 있습니다.\n- 체크인 시 숙소의 연령 제한 정책에 따라 투숙이 거절되는 경우, 이는 여행자 귀책 사유에 해당하며 당사는 이에 대하여 환불 등의 책임을 부담하지 않습니다.\n\n[입퇴실안내]\n- 입실: 15시 00분\n- 퇴실: 11시 00분\n- 입실 마감시간: 23시 00분\n※ 체크인 마감 시간 제한은 없으나, 늦은시간에 할 경우 펜션에 사전 문의 부탁드립니다.\n\n[인원추가정보]\n[연령기준]\n- 성인: 17세 이상\n- 아동: 24개월 이상~17세 미만\n- 유아: 24개월 미만\n\n[추가 요금]\n- 전객실\n- 요금: 성인 1인 10,000원, 아동 1인 무료, 유아 무료\n(1박기준/현장결제)\n※ 유아는 인원 수에 포함시키지 않습니다..\n※ 초과 입실 가능 인원: 최대 2인 (총 입실 인원 10명 이내) \n※ 침구추가는 추가된 인원수에 따라 제공됩니다.\n\n[개별바베큐]\n- 이용 객실: 전 객실\n- 이용 장소: 객실 테라스\n- 바베큐 형태: 숯불\n- 제공 구성: 숯불+그릴망\n- 이용 요금: 4인: 15,000(1박기준/현장결제)\n- 신청 : 사전예약\n- 준비 소요시간: 10분 \n- 우천 시: 이용 불가\n- 동계 시: 이용 가능\n- 강풍 시: 이용 가능\n※ 이용 시간은 제한 없습니다.\n\n[애견동반]\n- 이용 객실: 전 객실\n- 이용 요금: 무료\n- 제한 무게: 없음\n- 제한 마릿수: 없음\n- 반려동물 허용 종류: 반려견, 반려묘 \n- 제한 사항: 없음\n- 애견 비품: 없음\n\n[불멍]\n- 이용 객실: 전 객실\n- 운영 기간: 제한 없음\n- 이용 장소: 객실 테라스 앞 마당\n- 제공 구성: 개인 준비\n- 개인 불멍 용품(화롯대, 연료 등) 지참: 가능\n- 외부 장작 반입: 가능\n- 이용 요금: 무료\n- 신청 : 사전 예약\n- 우천 시: 이용 불가\n※ 이용 시간은  제한 없습니다.\n\n[편의 및 주변 시설]\n- 와이파이 보유\n- 화재감지기 보유\n\n[주변여행지]\n\n- 우도정원 차량 약 3분\n- 산호해수욕장 차량 약 4분\n- 천진항 차량 약 5분\n- 하고동해수욕장 차량 약 6분\n- 훈데르트바서파크 차량 약 6분\n\n[주차장]\n- 주차장 보유\n- 이용 요금: 무료\n- 주차 대수: 한 객실에 2대 주차 가능\n- 위치: 펜션 바로 앞\n- 전기차 충전기 이용 불가",
     "reservationGuide": "- 숙소 정책에 따라 만 19세 미만 미성년자의 단독 투숙은 제한될 수 있습니다.\n- 만 19세 미만 여행자의 경우 숙소 정책에 따라 법정대리인의 동반 또는 법정대리인 동의서 제출을 요구받을 수 있습니다.\n- 체크인 시 숙소의 연령 제한 정책에 따라 투숙이 거절되는 경우, 이는 여행자 귀책 사유에 해당하며 당사는 이에 대하여 환불 등의 책임을 부담하지 않습니다.",
     "province": "도/시",
     "city": "시/군/구",
     "domain": "udogeo.kr",
-    "realtimeBookingId": "",
+    "realtimeBookingId": "https://www.bookingplay.co.kr/booking/1/13787",
     "ybsId": "",
     "tripPropertyId": "13787",
     "partnerType": "distributor_b",
@@ -302,7 +302,7 @@
           {
             "id": "01a230d5-fbb4-78be-ba60-231f20f8819f",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/UcnOhPEGV5sS.jpg",
-            "sortOrder": 1,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -312,7 +312,7 @@
           {
             "id": "01a230d5-fbb4-7d3b-a571-38ce5d4f8fed",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/5vG3yw0hBiek.jpg",
-            "sortOrder": 2,
+            "sortOrder": 0,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -320,7 +320,7 @@
           {
             "id": "01a230d5-fbb4-7d86-8d78-150de663d4b7",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/MLY1sIlEwOp0.jpg",
-            "sortOrder": 3,
+            "sortOrder": 1,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -328,7 +328,7 @@
           {
             "id": "01a230d5-fbb4-7da5-9e4b-88347345ffb9",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/fQgV7AMjDC5q.jpg",
-            "sortOrder": 4,
+            "sortOrder": 2,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -336,7 +336,7 @@
           {
             "id": "01a230d5-fbb4-7eb5-885d-b970cdc07d99",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/0VFzjwYTQSGX.jpg",
-            "sortOrder": 5,
+            "sortOrder": 3,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -344,7 +344,7 @@
           {
             "id": "01a230d5-fbb4-7edb-ae17-3d54c28e2a11",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/Hov7hOXL5Mri.jpg",
-            "sortOrder": 6,
+            "sortOrder": 4,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -352,7 +352,7 @@
           {
             "id": "01a230d5-fbb4-7f09-b9a4-29f40244affc",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/DwSoismrN1AQ.jpg",
-            "sortOrder": 7,
+            "sortOrder": 5,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -360,7 +360,7 @@
           {
             "id": "01a230d5-fbb4-7f22-9906-d427ec0f4025",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/TWInkqylQcxr.jpg",
-            "sortOrder": 8,
+            "sortOrder": 6,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -368,7 +368,7 @@
           {
             "id": "01a230d5-fbb4-7f3a-b885-4625d01fc85a",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/yq7wjDOGT6Ld.jpg",
-            "sortOrder": 9,
+            "sortOrder": 7,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -376,7 +376,7 @@
           {
             "id": "01a230d5-fbb4-7f67-bb80-516f1a8d6b88",
             "url": "https://bookingplay-media.s3.amazonaws.com/item_images/2026/12/01/v4yzDWetnFEB.jpg",
-            "sortOrder": 10,
+            "sortOrder": 8,
             "description": "",
             "isSelected": true,
             "blockId": null
@@ -1764,7 +1764,7 @@
           "sections": [
             {
               "hero": {
-                "title": "",
+                "title": "물결을 따라 시선을 두고, 고요한 시간",
                 "images": [
                   {
                     "id": "01a239b8-d229-700b-b3e9-c6cb51343185",
