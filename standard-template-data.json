@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.10.0",
-    "generatedAt": "2026-12-03T03:02:21.212066584Z",
+    "version": "1.11.0",
+    "generatedAt": "2026-12-03T03:04:09.487814368Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1764,7 +1764,7 @@
           "sections": [
             {
               "hero": {
-                "title": "물결을 따라 시선을 두고, 고요한 시간",
+                "title": "물결을 따라 시선을 두고, 고요하게 보내는 시간",
                 "images": [
                   {
                     "id": "01a239b8-d229-700b-b3e9-c6cb51343185",
