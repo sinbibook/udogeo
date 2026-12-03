@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.15.0",
-    "generatedAt": "2026-12-03T03:29:02.820623939Z",
+    "version": "1.16.0",
+    "generatedAt": "2026-12-03T03:31:15.830247657Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1874,7 +1874,7 @@
                     "id": "01a239cf-7110-7c10-9df0-f919e7253f67",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225620-ghkafak3su.jpg",
                     "sortOrder": 0,
-                    "description": "사계절 풍경을 바라보며 힐링",
+                    "description": "눈 앞에 펼쳐지는 사계절 풍경",
                     "isSelected": true,
                     "blockId": null
                   },
