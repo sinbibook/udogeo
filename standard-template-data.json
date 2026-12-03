@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.9.0",
-    "generatedAt": "2026-12-03T03:01:16.858441314Z",
+    "version": "1.10.0",
+    "generatedAt": "2026-12-03T03:02:21.212066584Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1852,7 +1852,7 @@
                 "description": "A Slow Afternoon by the Sea"
               },
               "closing": {
-                "title": "",
+                "title": "A RETREAT BY THE SEA",
                 "images": [
                   {
                     "id": "01a239c3-5ccb-7149-88db-653ea4479921",
@@ -1865,7 +1865,7 @@
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": ""
+                "description": "눈앞에 펼쳐진 바다를 바라보며 잠시 일상에서 벗어나,\n소중한 사람과 함께 느긋한 시간을 보내보세요.\n잔잔한 물결과 함께한 순간이 여행의 좋은 기억으로 남습니다."
               },
               "essence": {
                 "title": "",
