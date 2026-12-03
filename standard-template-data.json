@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.11.0",
-    "generatedAt": "2026-12-03T03:04:09.487814368Z",
+    "version": "1.12.0",
+    "generatedAt": "2026-12-03T03:05:41.210361126Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -1906,7 +1906,7 @@
                     "id": "01a239cf-70fc-743a-b283-af885587e441",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a239b0-76ff-7b26-a5e6-f291af57483b/index_essence/1796266225623-7xeq1om2nv.jpg",
                     "sortOrder": 4,
-                    "description": "",
+                    "description": "제주 우도지오펜션만의 특별함",
                     "isSelected": true,
                     "blockId": null
                   }
