@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.23.0",
-    "generatedAt": "2026-12-14T10:29:59.807715141Z",
+    "version": "1.24.0",
+    "generatedAt": "2026-12-17T10:29:06.225387147Z",
     "templateType": "trip_e",
     "propertyId": "01a18a6e-8c1e-79f2-bee4-6e2697b4386e",
     "homepageId": "01a239b0-76ff-7b26-a5e6-f291af57483b"
@@ -28,7 +28,7 @@
     "city": "시/군/구",
     "domain": "udogeo.kr",
     "realtimeBookingId": "https://booking.naver.com/booking/3/bizes/1797032",
-    "ybsId": "",
+    "ybsId": "82045",
     "tripPropertyId": "13787",
     "partnerType": "distributor_b",
     "tripProviderName": "(주)신비서",
