@@ -76,7 +76,8 @@
     // 예약안내: property.usageGuide (\n→<br>)
     var guideEl = document.querySelector('[data-reservation-guide]');
     if (guideEl) {
-      var guideText = prop.usageGuide || '';
+      // ⚠️ usageGuide 뒤에 붙는 채널 문구 블록은 걷어낸다 (base-mapper stripChannelBlocks)
+      var guideText = this.stripChannelBlocks(prop.usageGuide) || '';
       guideEl.innerHTML = guideText
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
@@ -103,9 +104,10 @@
     var el = document.querySelector('#reserve .golink a');
     if (el && bookingUrl && bookingUrl !== '#!') {
       el.href = 'javascript:void(0)';
-      el.addEventListener('click', function () {
+      // 다시 매핑돼도 예약창이 여러 개 열리지 않게 쌓지 않고 덮어쓴다
+      el.onclick = function () {
         window.open(bookingUrl, '_blank');
-      });
+      };
     }
   };
 

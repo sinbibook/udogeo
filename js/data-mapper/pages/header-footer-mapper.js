@@ -47,6 +47,34 @@
     });
   }
 
+  // PC 헤더 대메뉴(ABOUT·ROOMS·SPECIAL·RESERVE·TRAVEL) 클릭 → 그 대메뉴의 첫 번째로 보이는 소메뉴로 이동.
+  // href 를 복사하지 않고 소메뉴 링크를 대신 클릭한다. 예약하기([data-booking-link])처럼
+  // href 가 아니라 클릭 핸들러로 새 창을 여는 소메뉴도 같은 동작을 하게 하기 위해서다.
+  // 소메뉴(객실·시설·미리보기)는 매핑할 때마다 바뀌므로 클릭 시점에 찾고,
+  // 미리보기는 샘플 → 실제 데이터로 mapPage 가 다시 돌기 때문에 위임 리스너는 한 번만 단다.
+  var depth1ClickBound = false;
+  function bindHeaderDepth1Click() {
+    if (depth1ClickBound) return;
+    depth1ClickBound = true;
+    document.addEventListener('click', function (e) {
+      var depth1Link = e.target.closest && e.target.closest('#shGnb .sh_nav .depth1_a');
+      if (!depth1Link) return;
+      e.preventDefault();
+      var box = depth1Link.parentElement && depth1Link.parentElement.querySelector('.depth_box');
+      if (!box) return;
+      var items = box.querySelectorAll(':scope > li');
+      for (var i = 0; i < items.length; i++) {
+        // 숨긴 소메뉴(미리보기 off 등)는 mapper 가 inline display:none 으로 처리한다
+        if (items[i].style.display === 'none') continue;
+        var subLink = items[i].querySelector('a');
+        if (subLink) {
+          subLink.click();
+          return;
+        }
+      }
+    });
+  }
+
   function HeaderFooterMapper() {
     BaseDataMapper.call(this);
   }
@@ -66,6 +94,7 @@
     this.mapTravelMenu();
     this.mapLayoutMapMenu();
     this.mapHeaderNavHover();
+    bindHeaderDepth1Click();
     this.mapFooter();
     mapFooterCalendar(this.data);
   };
@@ -90,6 +119,8 @@
     document.querySelectorAll('[data-travel-menu]').forEach(function (el) {
       el.style.display = hide ? 'none' : '';
     });
+    // PC 대메뉴 여백 기준 (common.css --gnb-gap)
+    document.documentElement.setAttribute('data-travel', hide ? 'off' : 'on');
   };
 
   // MAPPER: footer 대메뉴 → 헤더 각 대메뉴의 첫 서브메뉴로 이동
@@ -112,22 +143,23 @@
     }
   };
 
-  // MAPPER: homepage.images[0].logo[isSelected].url
+  // MAPPER: homepage.images[0].logo[isSelected].url → [data-logo] (크기는 common.css)
+  //         getColorLogo() → [data-logo-on] (메뉴가 열렸을 때 컬러 로고, 없으면 대표 로고)
   HeaderFooterMapper.prototype.mapLogo = function () {
     var logoUrl = this.getLogo();
-    var els = document.querySelectorAll('[data-logo]');
+    var colorUrl = logoUrl ? this.getColorLogo() : '';
+    var els = document.querySelectorAll('[data-logo], [data-logo-on]');
     if (!els || !els.length) return;
 
     els.forEach(function (el) {
-      el.style.width = '140px';
-      el.style.height = 'auto';
-
       if (logoUrl) {
         // 실제 로고 적용 + placeholder 클래스 제거(회색 배경 잔존 방지)
-        ImageHelpers.setImage(el, logoUrl, '로고');
+        el.style.width = '';
+        ImageHelpers.setImage(el, el.hasAttribute('data-logo-on') ? (colorUrl || logoUrl) : logoUrl, '로고');
         el.setAttribute('data-logo-mapped', '');
       } else if (!el.hasAttribute('data-logo-mapped')) {
         // 이전 실행에서 실제 로고가 이미 들어갔다면 placeholder로 덮어쓰지 않음
+        el.style.width = '140px';
         ImageHelpers.applyPlaceholder(el);
       }
     });
@@ -139,6 +171,7 @@
     if (logoUrl) {
       root.style.setProperty('--logo-src', 'url("' + String(logoUrl).replace(/"/g, '%22') + '")');
       root.setAttribute('data-logo-ready', '');
+      root.toggleAttribute('data-logo-color', !!colorUrl);
     } else if (!root.hasAttribute('data-logo-ready')) {
       root.style.removeProperty('--logo-src');
     }
@@ -163,9 +196,11 @@
     document.querySelectorAll('[data-booking-link]').forEach(function (el) {
       if (bookingUrl && bookingUrl !== '#!') {
         el.href = 'javascript:void(0)';
-        el.addEventListener('click', function () {
+        // addEventListener 로 쌓지 않고 덮어쓴다. 배포본도 headerFooterLoaded 와 preview-handler 가
+        // 각각 매핑해 두 번 도는데, 쌓이면 예약창이 두 개 열린다
+        el.onclick = function () {
           window.open(bookingUrl, '_blank');
-        });
+        };
       }
     });
   };

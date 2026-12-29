@@ -449,8 +449,9 @@
 #roomList .room_list.on{pointer-events:auto}
 #roomList .room_list a.link {position:absolute;left:0;top:0;width:50%;height:100%;z-index:1; pointer-events: auto; }
 #roomList .room_list .img{opacity:1;transform:translateX(-60px);width:750px;min-height:450px;background:center no-repeat;background-size:cover;transition:all .8s cubic-bezier(0.165, 0.840, 0.440, 1)}
-#roomList .room_list .info{opacity:0;transform:translateX(60px);display:flex;flex-flow:column;position:relative;width:calc(100% - 750px);padding:238px 0 0 100px;border-top:1px solid rgba(120, 102, 89, 0.25);transition:all .8s cubic-bezier(0.165, 0.840, 0.440, 1)}
-#roomList .room_list .info .name{padding-bottom:20px;font-size:38px;font-weight:300;color:var(--color-secondary);text-transform:uppercase;font-family: var(--font-ko-main);}
+#roomList .room_list .info{opacity:0;transform:translateX(60px);display:flex;flex-flow:column;position:relative;width:calc(100% - 750px);padding:238px 250px 0 100px;border-top:1px solid rgba(120, 102, 89, 0.25);transition:all .8s cubic-bezier(0.165, 0.840, 0.440, 1)}
+/* 객실명: 띄어쓰기 없는 긴 이름(예: 풀빌라 A (수영장,개별바베큐,조식리뷰이벤트))도 블록 안에서 줄바꿈 */
+#roomList .room_list .info .name{padding-bottom:20px;font-size:38px;font-weight:300;color:var(--color-secondary);text-transform:uppercase;font-family: var(--font-ko-main);overflow-wrap:anywhere}
 #roomList .room_list .info .desc{padding-top:60px;color:#333;opacity:0.7;word-break:keep-all}
 #roomList .room_list .info ul{display:flex;align-items:center;gap:35px}
 #roomList .room_list .info ul li{display:flex;position:relative;color:#333;opacity:0.7}
@@ -503,7 +504,7 @@
     #roomList .tit_area div b{font-size:19px}
     #roomList .tit_area div p{font-size:68px}
     #roomList .room_list img{width:43%}
-    #roomList .room_list .info{padding:220px 0 0 85px;transform:none;width:57%}
+    #roomList .room_list .info{padding:220px 170px 0 85px;transform:none;width:57%}
     #roomList .tabs{left:-11%;}
     #layout .bg:before {right:130px;}
     #layout .bg:after {left:130px;}
@@ -511,12 +512,14 @@
 
 @media (max-width:1250px) {
     #roomList .controls {left: 66%;width: 12%;}
-    #roomList .all_wrap::before{right:90px}      
+    #roomList .all_wrap::before{right:90px}
+    #roomList .room_list .info{padding-right:130px}
 }
 @media (max-width:1180px){
     #roomList{padding:0 0 0 40px}
     #roomList .all_wrap::before{right:40px}
     #roomList .tit_area div{width:478px}
+    #roomList .room_list .info{padding-right:80px}
 }
 @media (max-width:1024px){
     #roomList::before{height:280px}
@@ -527,7 +530,7 @@
     #roomList .tit_area div p{padding-top:15px;font-size:38px}
     #roomList .room_slide{padding-bottom:125px;height:455px}
     #roomList .room_list .img{transform:translateX(-30px);width:48%}
-    #roomList .room_list .info{padding:90px 0 0 45px;width:52%}
+    #roomList .room_list .info{padding:90px 80px 0 45px;width:52%}
     #roomList .room_list .info .name{padding-bottom:15px;font-size:28px}
     #roomList .room_list .info ul{gap:30px}
     #roomList .room_list .info ul li{font-size:14px}
@@ -571,7 +574,7 @@
     /* 모바일: 썸네일을 자르지 않고 원본 비율 그대로 (PC용 min-height 450 해제) */
     #roomList .room_list .img{margin:auto;width:80%;height:auto;min-height:0;transform:none;order:2}
     #roomList .room_list .img img{display:block;height:auto !important}
-    #roomList .room_list .info{align-items:center;padding:70px 0 0 0;margin:0 auto;width:100%}
+    #roomList .room_list .info{align-items:center;padding:70px 20px 0 20px;margin:0 auto;width:100%;text-align:center}
     #roomList .room_list .info .name{padding-bottom:10px;font-size:20px}
     #roomList .room_list .info ul{gap:20px}
     #roomList .room_list .info ul li::before{right:-10px}
@@ -606,7 +609,7 @@
     #roomList .room_slide{padding-bottom:60px}
     #roomList .room_list{gap:25px}
     #roomList .room_list .img{width:65%}
-    #roomList .room_list .info{padding:60px 0 0 0}
+    #roomList .room_list .info{padding:60px 20px 0 20px}
     #roomList .room_list .info .name{padding-bottom:5px;font-size:18px}
     #roomList .room_list .info ul li{font-size:13px}
     #roomList .room_list .info .desc{padding-top:10px;font-size:13px}

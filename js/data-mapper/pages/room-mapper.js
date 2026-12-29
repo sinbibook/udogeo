@@ -205,10 +205,11 @@
       var bookingUrl = this.getBookingUrl();
       if (bookingUrl && bookingUrl !== '#!') {
         golink.href = bookingUrl;
-        golink.addEventListener('click', function (e) {
+        // 다시 매핑돼도 예약창이 여러 개 열리지 않게 쌓지 않고 덮어쓴다
+        golink.onclick = function (e) {
           e.preventDefault();
           window.open(bookingUrl, '_blank');
-        });
+        };
       }
     }
 
